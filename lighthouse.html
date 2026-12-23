@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Lighthouse — Ben Nguyen</title>
+<meta name="description" content="An upcoming offline language guide for understanding slang, idioms, and ambiguous conversations in 12 languages.">
+<meta name="theme-color" content="#faf9f5">
+<link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body id="top"><a class="skip" href="#main">Skip to content</a>
+<header class="wrap"><a class="brand" href="index.html" aria-label="Ben Nguyen home"><img src="favicon.svg?v=3" width="38" height="38" alt="">Ben Nguyen</a>
+<nav aria-label="Main"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a class="github" href="https://github.com/benzenma123">GitHub <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5M5 5h10v10"/></svg></a><a class="contact" href="contact.html">Get in touch <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10h15m-6-6 6 6-6 6"/></svg></a></nav></header>
+<main id="main" tabindex="-1" class="wrap">
+<article class="detail">
+<a class="textlink" href="index.html#work">Selected work <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10H3m6-6-6 6 6 6"/></svg></a>
+<div class="overview"><div><div class="eyebrow"><i></i> Upcoming</div><h1>Project Lighthouse</h1><p class="lead">A multilingual dictionary for reading ambiguous language in context.</p></div>
+<img width="720" height="432" src="coast.svg" alt="A lighthouse on the coast at dusk"></div>
+<dl><div><dt>My role</dt><dd>Founder &amp; project lead</dd></div><div><dt>Stage</dt><dd>Working prototype</dd></div><div><dt>Built with</dt><dd>JavaScript, HTML, CSS, Node.js</dd></div></dl>
+<section class="columns"><h2>One word, two readings</h2><div>
+<p class="lead">“Keep the receipts for the return.”<br>“She brought receipts from the group chat.”</p>
+<p>The first speaker is talking about proof of purchase. The second could mean screenshots that back up a claim. I started Lighthouse because looking up a word in isolation can miss the difference.</p>
+<p>In the prototype, you can compare two examples, then look at the messages before and after a match. Lighthouse leaves the interpretation to the reader.</p></div></section>
+<figure><img src="dictionary.png" width="1280" height="900" loading="lazy" alt="Lighthouse comparing literal and figurative uses of receipts, thả thính and tea"><figcaption>Prototype · English and Vietnamese examples from the dictionary</figcaption></figure>
+<section class="columns"><h2>Design decisions</h2><div>
+<p class="lead">You shouldn’t have to upload a conversation to look up a phrase.</p>
+<p>Node.js builds a single HTML file that includes the dictionary and the matching rules. The browser does the review locally, so the file works offline and the app keeps no message history.</p>
+<p>I defined the project scope, the multilingual review workflow, and the format for paired examples. I used OpenAI Codex to help implement the interface, draft entries, and write automated checks.</p>
+<p>The current build has 218 entries across 12 languages, including 32 pairs of meanings. The rules can find a phrase, but they can’t determine someone’s intent. My next step is to check the examples with fluent speakers.</p>
+<a class="btn" href="contact.html">Discuss the project <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10h15m-6-6 6 6-6 6"/></svg></a></div></section></article></main>
+<footer class="wrap"><span>© Ben Nguyen</span><div><a class="textlink" href="https://github.com/benzenma123">GitHub <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5M5 5h10v10"/></svg></a><a class="textlink" href="mailto:haidangchauduc@gmail.com">Email <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5M5 5h10v10"/></svg></a><a class="up" href="#top">Back to top <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v15m-6-6 6 6 6-6"/></svg></a></div></footer></body></html>
